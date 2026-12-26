@@ -1,0 +1,11 @@
+{
+  "title": "LLM memory requirements for Ollama models (2026-12-01)",
+  "upload_type": "dataset",
+  "description": "<p>VRAM and RAM requirements for 11 local LLM models (Llama, Qwen, DeepSeek R1, Phi-4) across 5 GGUF quantizations and 4K, 32K, and 128K context lengths, with KV cache breakdown and estimation script.</p><p>Interactive calculator: <a href=\"https://nocthost.com/tools/llm-memory-calculator\">https://nocthost.com/tools/llm-memory-calculator</a></p>",
+  "creators": [{ "name": "NoctHost" }],
+  "license": "cc-by-4.0",
+  "keywords": ["llm", "vram", "ollama", "gguf", "quantization", "kv-cache", "gpu", "benchmark"],
+  "related_identifiers": [
+    { "identifier": "https://nocthost.com/tools/llm-memory-calculator", "relation": "isSupplementTo", "scheme": "url" }
+  ]
+}
